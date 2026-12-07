@@ -1,0 +1,3 @@
+customer,start_utc,end_utc,state,source
+northstar,2026-11-14T09:18Z,2026-11-14T09:22Z,down,Regional gateway four-minute sample
+northstar,2026-11-14T09:22Z,2026-11-14T09:25Z,healthy,Regional gateway four-minute sample
