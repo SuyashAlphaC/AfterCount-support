@@ -14,6 +14,8 @@ The installed app keeps reviews in Forge-hosted storage for the installation, ke
 
 When you use the Rovo agent, it reads the authorized review and supplies the selected customer’s calculation, recorded decision status, contract reference, evidence windows and file citations to Atlassian Rovo. Chat messages and answers are processed by Atlassian. The app code has no external model provider or analytics service. [Atlassian privacy policy](https://www.atlassian.com/legal/privacy-policy)
 
+Atlassian provides Forge invocation and error logs. AfterCount uses available logs to troubleshoot failures. The app code does not write review contents or uploaded CSVs to those logs. Site administrators can manage vendor log access in Atlassian Administration.
+
 The separate local preview saves its review in the browser’s local storage. Clearing site data for the preview removes that browser’s copy.
 
 ## Retention and requests
