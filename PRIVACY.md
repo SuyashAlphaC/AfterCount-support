@@ -8,7 +8,7 @@ When you open a review or ask AfterCount Investigator a question, the app uses y
 
 The review stores the service, region, billing month, customer identifiers and names, contract references, credit terms, imported monitoring intervals and their source labels. An import from an existing Jira attachment also records the attachment ID. The app records the acting Atlassian account ID and time alongside review changes and signed decisions so the team can trace who recorded them. Reviewers choose what to include in free-text fields and evidence files.
 
-When a reviewer pins an agreement, AfterCount reads the selected Confluence page version with that user’s permissions. Forge stores the page ID, version number, paragraph position, effective date and reviewer-confirmed Jira terms. The page title and original clause text are fetched again when someone opens the citation. Reviewers should enter terms and clause labels suitable for the issue’s editors.
+When a reviewer pins an agreement, AfterCount reads the selected Confluence page version with that user’s permissions. Forge stores the page ID, version number, paragraph position, effective date and reviewer-confirmed Jira terms. New pins also store a SHA-256 fingerprint of the selected paragraph text. The panel and Rovo fetch the source again using the viewer’s permissions and check the fingerprint before revealing the citation. Reviewers should enter terms, dates and clause labels suitable for the issue’s editors.
 
 ## Where information goes
 
