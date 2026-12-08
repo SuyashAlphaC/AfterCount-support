@@ -1,6 +1,6 @@
 # AfterCount for Jira privacy notice
 
-Effective December 7, 2026. AfterCount runs on Atlassian Forge. This notice explains the data the app uses when a site administrator installs it in Jira.
+Effective December 8, 2026. AfterCount runs on Atlassian Forge. This notice explains the data the app uses when a site administrator installs it in Jira and optionally connects Confluence.
 
 ## What the app uses
 
@@ -8,11 +8,13 @@ When you open a review or ask AfterCount Investigator a question, the app uses y
 
 The review stores the service, region, billing month, customer identifiers and names, contract references, credit terms, imported monitoring intervals and their source labels. An import from an existing Jira attachment also records the attachment ID. The app records the acting Atlassian account ID and time alongside review changes and signed decisions so the team can trace who recorded them. Reviewers choose what to include in free-text fields and evidence files.
 
+When a reviewer pins an agreement, AfterCount reads the selected Confluence page version with that user’s permissions. Forge stores the page ID, version number, paragraph position, effective date and reviewer-confirmed Jira terms. The page title and original clause text are fetched again when someone opens the citation. Reviewers should enter terms and clause labels suitable for the issue’s editors.
+
 ## Where information goes
 
 The installed app keeps reviews in Forge-hosted storage for the installation, keyed by Jira issue. Its backend calls Atlassian services. Issue editors can see the customer terms and evidence for the whole review. Requesting evidence creates a Jira subtask containing the customer name, service, region and monitoring window. Jira controls access to that subtask and the original attachments.
 
-When you use the Rovo agent, it reads the authorized review and supplies the selected customer’s calculation, recorded decision status, contract reference, evidence windows and file citations to Atlassian Rovo. Chat messages and answers are processed by Atlassian. The app code has no external model provider or analytics service. [Atlassian privacy policy](https://www.atlassian.com/legal/privacy-policy)
+When you use the Rovo agent, it reads the authorized review and supplies the selected customer’s calculation, recorded decision status, contract reference, evidence windows and file citations to Atlassian Rovo. Rovo can also receive the credit comparison and, when the current user can read the pinned page version, its title, clause excerpt, effective date and link. Chat messages and answers are processed by Atlassian. The app code has no external model provider or analytics service. [Atlassian privacy policy](https://www.atlassian.com/legal/privacy-policy)
 
 Atlassian provides Forge invocation and error logs. AfterCount uses available logs to troubleshoot failures. The app code does not write review contents or uploaded CSVs to those logs. Site administrators can manage vendor log access in Atlassian Administration.
 
